@@ -1,0 +1,33 @@
+<div class="overflow-x-auto">
+    <table class="w-full border-collapse">
+
+        <thead>
+        <tr class="bg-gradient-to-r from-blue-600 to-blue-700 text-white">
+            <th class="px-4 py-4 text-left font-semibold rounded-tl-lg">Nomi</th>
+            <th class="px-4 py-4 text-left font-semibold">Muallifi</th>
+            <th class="px-4 py-4 text-left font-semibold">Chop etilgan sana</th>
+            <th class="px-4 py-4 text-center font-semibold rounded-tr-lg">Amallar</th>
+        </tr>
+        </thead>
+        <tbody>
+         {% for book in books %}
+        <tr class="table-row border-b border-gray-200 hover:bg-blue-50">
+            <td class="px-4 py-4 text-gray-800 font-medium">{{book.name}}</td>
+            <td class="px-4 py-4 text-gray-700">{book.author}}</td>
+            <td class="px-4 py-4 text-gray-600">{{book.published}}</td>
+            <td class="px-4 py-4">
+                <div class="flex justify-center gap-2">
+                    <button class="btn-action bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg font-medium text-sm">
+                        Tahrirlash
+                    </button>
+                    <button class="btn-action bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg font-medium text-sm">
+                        O'chirish
+                    </button>
+                </div>
+            </td>
+        </tr>
+        {% endfor %}
+        </tbody>
+
+    </table>
+</div>

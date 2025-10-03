@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block main %}
+<main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+    <div class="bg-white rounded-2xl shadow-xl p-6 sm:p-8">
+        <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 text-center">
+            📚 Kitoblar ro'yxati
+        </h1>
+
+        <!-- Table  -->
+        {% include "components/table.html" %}
+
+        <!-- Add New Book Button  -->
+        {% include "components/addbook.html" %}
+    </div>
+</main>
+{% endblock %}
